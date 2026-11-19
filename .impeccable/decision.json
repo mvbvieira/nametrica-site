@@ -1,0 +1,104 @@
+{
+  "title": "Escolha o mundo visual da Nametrica",
+  "question": "O sorteio indicou a placa de horário na porta de vidro. Fique com ela, escolha outra ou sorteie de novo.",
+  "options": [
+    {
+      "id": "assigned",
+      "label": "Placa de horário na porta",
+      "kicker": "THE ROLL",
+      "lineage": "vinil de recorte branco na porta de vidro do comércio brasileiro: \"SEG A SEX 6h às 22h\"",
+      "thesis": "A Nametrica mede o atendimento no relógio da empresa: a espera só conta enquanto a porta está aberta.",
+      "palette": ["#1d3b4a", "#f7f8f6", "#e9eef0", "#f2b705", "#0f1a20"],
+      "materials": ["vidro esverdeado com reflexo", "letra de vinil branca recortada", "placa ABERTO/FECHADO pendurada"],
+      "viewport": "A página é a porta: à esquerda, a placa de horário em vinil com a semana; colado nela, um bilhete de conversa real mostra uma pergunta às 21h52 respondida às 6h08, com a espera contada de 16 min no horário útil. Título e o botão 'Falar com a Nametrica' em vinil branco sobre o vidro.",
+      "risk": "Se o vidro virar textura decorativa, perde a ideia; o vinil precisa trazer o conteúdo de verdade.",
+      "raised": [
+        {"from": "design-canon-bauhaus-foundation-workshop", "raise": "Cor racionada por função: amarelo só para espera, verde-petróleo para estrutura, nunca decoração."},
+        {"from": "paper-folds-pleats-deployable-orizuru-crane-sequence", "raise": "O 'como funciona' é sequência de verdade (conectar, ler, medir) e ganha numeração fixa numa coluna de margem."},
+        {"from": "brand-identity-canon-fletcher-wit-poster", "raise": "Uma ideia só domina cada dobra da página, como a pergunta da madrugada no topo."}
+      ]
+    },
+    {
+      "id": "model-pick",
+      "label": "Painel de senhas",
+      "kicker": "IMPECCABLE’S PICK",
+      "lineage": "painel de LED vermelho e senha de papel térmico de banco, clínica e Poupatempo",
+      "thesis": "Todo mundo já esperou olhando o painel: a Nametrica mostra ao dono quanto o cliente dele espera.",
+      "palette": ["#141414", "#ff3b1f", "#f4f1e8", "#8a8f94"],
+      "materials": ["dígitos de 7 segmentos", "papel térmico da senha", "chapa de alumínio"],
+      "viewport": "Painel escuro chamando 'SENHA 042 · aguardando há 2h14' e a senha de papel impressa com o resumo da conversa.",
+      "risk": "Familiar; LED vermelho sobre preto é perto do visual 'escuro com uma cor forte' que muita página usa."
+    },
+    {
+      "id": "design-canon-bauhaus-foundation-workshop",
+      "label": "Oficina Bauhaus",
+      "verdict": "declined",
+      "lineage": "curso básico da Bauhaus",
+      "palette": ["#ffffff", "#e63022", "#f5c400", "#1f4fa3"],
+      "materials": ["formas primárias", "mesa branca"],
+      "case": "Dono de academia não se reconhece em exercício de composição; a mensagem do produto fica abstrata.",
+      "kept": "Cor racionada por função."
+    },
+    {
+      "id": "brand-identity-canon-fletcher-wit-poster",
+      "label": "Cartaz de trocadilho visual",
+      "verdict": "declined",
+      "lineage": "cartazes de Alan Fletcher",
+      "palette": ["#ffffff", "#2747c9", "#3aa655", "#e8412c"],
+      "materials": ["papel recortado", "giz de cera"],
+      "case": "Leve demais para um revisor da Meta e para quem decide sobre dados de clientes.",
+      "kept": "Uma ideia domina cada parte."
+    },
+    {
+      "id": "paper-folds-pleats-deployable-orizuru-crane-sequence",
+      "label": "Tsuru de papel",
+      "verdict": "declined",
+      "lineage": "sequência de dobras do origami",
+      "palette": ["#d8402b", "#f4efe6", "#c9a227", "#1b1b1b"],
+      "materials": ["washi", "vincos"],
+      "case": "Sem ligação com atendimento nem com academia.",
+      "kept": "Sequência numerada numa coluna de margem."
+    },
+    {
+      "id": "magnetism-electricity-plasma-hand-bent-neon-circuit",
+      "label": "Letreiro de neon",
+      "verdict": "declined",
+      "lineage": "neon dobrado à mão",
+      "palette": ["#0b0d14", "#3a5bff", "#ff4b3a"],
+      "materials": ["vidro", "brilho de gás"],
+      "case": "Escuro com uma cor brilhante é o visual padrão; não explica o produto.",
+      "kept": "Nenhuma disciplina nova além do traço contínuo, que não serve aqui."
+    },
+    {
+      "id": "scientific-notation-particle-detector-event-display",
+      "label": "Detector de partículas",
+      "verdict": "declined",
+      "lineage": "visualização de colisões",
+      "palette": ["#05070a", "#f2d22e", "#3cc7e6", "#e43b3b"],
+      "materials": ["anéis de detector", "trilhas"],
+      "case": "Técnico demais para o dono de academia.",
+      "kept": "Confiança expressa no traço; fica para as evidências da IA no produto."
+    },
+    {
+      "id": "medium-native-one-bit-desktop",
+      "label": "Desktop de 1 bit",
+      "verdict": "declined",
+      "lineage": "primeiros desktops monocromáticos",
+      "palette": ["#000000", "#ffffff"],
+      "materials": ["pontilhado", "janelas"],
+      "case": "Nostalgia sem relação com o público nem com o produto.",
+      "kept": "Vocabulário de estado rígido e consistente."
+    }
+  ],
+  "reroll": {"registers": ["safer", "bolder"]},
+  "canon": true,
+  "canonCard": {
+    "label": "O padrão de SaaS",
+    "thesis": "Página de software B2B bem feita: título, captura do painel e seções de recurso.",
+    "palette": ["#ffffff", "#111827", "#2563eb"],
+    "materials": ["grade limpa", "captura do painel"],
+    "viewport": "Título à esquerda, imagem do painel à direita.",
+    "risk": "Igual a qualquer concorrente."
+  },
+  "steer": true
+}

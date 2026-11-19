@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nametrica: opções de logo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root { --ink:#0f1a20; --deep:#1d3b4a; --amber:#f2b705; --paper:#f7f8f6; --line:#dfe4e6; --muted:#5a6a72; }
+  * { box-sizing:border-box; margin:0; }
+  body { font-family:"Familjen Grotesk", system-ui, sans-serif; background:var(--paper); color:var(--ink); padding:40px 16px; }
+  main { max-width:1100px; margin:0 auto; }
+  h1 { font-size:28px; font-weight:700; letter-spacing:-0.02em; margin-bottom:6px; }
+  p.lead { color:var(--muted); margin-bottom:32px; max-width:62ch; line-height:1.5; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(320px, 1fr)); gap:20px; }
+  article { background:#fff; border:1px solid var(--line); border-radius:12px; overflow:hidden; }
+  .stage { display:flex; align-items:center; gap:14px; padding:36px 28px; }
+  .stage.dark { background:var(--deep); color:#f7f8f6; }
+  .word { font-size:34px; font-weight:700; letter-spacing:-0.03em; }
+  .mini { display:flex; gap:10px; align-items:center; padding:12px 28px; border-top:1px solid var(--line); }
+  .mini svg { display:block; }
+  .info { padding:16px 28px 22px; border-top:1px solid var(--line); }
+  .info h2 { font-size:17px; font-weight:700; margin-bottom:4px; }
+  .info p { color:var(--muted); font-size:14px; line-height:1.45; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Cinco caminhos para a logo da Nametrica</h1>
+  <p class="lead">Cada opção aparece em fundo claro, em fundo escuro e pequena (32, 20 e 16 px, como favicon). As cores são provisórias e seguem o mundo visual que você escolher para o site.</p>
+
+  <svg width="0" height="0" style="position:absolute">
+    <defs>
+      <!-- 1. Balão-relógio -->
+      <symbol id="l1" viewBox="0 0 48 48">
+        <path d="M24 4a20 20 0 1 1-10.6 37L5 44l3-8.2A20 20 0 0 1 24 4z" fill="currentColor"/>
+        <circle cx="24" cy="24" r="2.6" fill="var(--amber)"/>
+        <path d="M24 24V12.5M24 24l7.5 4.5" stroke="var(--amber)" stroke-width="3.4" stroke-linecap="round" fill="none"/>
+      </symbol>
+      <!-- 2. Balão com régua -->
+      <symbol id="l2" viewBox="0 0 48 48">
+        <path d="M8 6h32a4 4 0 0 1 4 4v22a4 4 0 0 1-4 4H20l-9 8v-8H8a4 4 0 0 1-4-4V10a4 4 0 0 1 4-4z" fill="currentColor"/>
+        <path d="M11 30v-6M17 30v-10M23 30v-6M29 30v-14M35 30v-6" stroke="var(--amber)" stroke-width="3" stroke-linecap="round"/>
+      </symbol>
+      <!-- 3. Pergunta e resposta formando um N -->
+      <symbol id="l3" viewBox="0 0 48 48">
+        <path d="M5 8a4 4 0 0 1 4-4h11a4 4 0 0 1 4 4v18a4 4 0 0 1-4 4h-6l-9 7z" fill="currentColor"/>
+        <path d="M43 40a4 4 0 0 1-4 4H28a4 4 0 0 1-4-4V22a4 4 0 0 1 4-4h6l9-7z" fill="var(--amber)"/>
+      </symbol>
+      <!-- 4. Intervalo medido entre duas mensagens -->
+      <symbol id="l4" viewBox="0 0 48 48">
+        <rect x="3" y="7" width="16" height="12" rx="6" fill="currentColor"/>
+        <rect x="29" y="29" width="16" height="12" rx="6" fill="currentColor"/>
+        <path d="M11 25v12h12M37 23V11H25" stroke="var(--amber)" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      </symbol>
+      <!-- 5. Monograma n com cauda de balão -->
+      <symbol id="l5" viewBox="0 0 48 48">
+        <path d="M8 44V22a16 16 0 0 1 32 0v14a8 8 0 0 0 4 7c-6 1.5-12-1-13-7V22a7 7 0 0 0-14 0v22z" fill="currentColor"/>
+        <circle cx="24" cy="22" r="3" fill="var(--amber)"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <div class="grid">
+    <article>
+      <div class="stage"><svg width="52" height="52"><use href="#l1"/></svg><span class="word">nametrica</span></div>
+      <div class="stage dark"><svg width="52" height="52"><use href="#l1"/></svg><span class="word">nametrica</span></div>
+      <div class="mini"><svg width="32" height="32"><use href="#l1"/></svg><svg width="20" height="20"><use href="#l1"/></svg><svg width="16" height="16"><use href="#l1"/></svg></div>
+      <div class="info"><h2>1. Balão-relógio</h2><p>O balão de conversa é o mostrador e o ponteiro marca a espera. É a leitura mais direta de "tempo de resposta no WhatsApp", sem usar o ícone do WhatsApp.</p></div>
+    </article>
+    <article>
+      <div class="stage"><svg width="52" height="52"><use href="#l2"/></svg><span class="word">nametrica</span></div>
+      <div class="stage dark"><svg width="52" height="52"><use href="#l2"/></svg><span class="word">nametrica</span></div>
+      <div class="mini"><svg width="32" height="32"><use href="#l2"/></svg><svg width="20" height="20"><use href="#l2"/></svg><svg width="16" height="16"><use href="#l2"/></svg></div>
+      <div class="info"><h2>2. Régua na conversa</h2><p>Marcas de régua dentro do balão: a conversa medida. Puxa para o "métrica" do nome. Some um pouco a 16 px.</p></div>
+    </article>
+    <article>
+      <div class="stage"><svg width="52" height="52"><use href="#l3"/></svg><span class="word">nametrica</span></div>
+      <div class="stage dark"><svg width="52" height="52"><use href="#l3"/></svg><span class="word">nametrica</span></div>
+      <div class="mini"><svg width="32" height="32"><use href="#l3"/></svg><svg width="20" height="20"><use href="#l3"/></svg><svg width="16" height="16"><use href="#l3"/></svg></div>
+      <div class="info"><h2>3. Pergunta e resposta</h2><p>Dois balões encaixados, o do cliente e o da empresa, desenham um N. Simples e forte em tamanho pequeno.</p></div>
+    </article>
+    <article>
+      <div class="stage"><svg width="52" height="52"><use href="#l4"/></svg><span class="word">nametrica</span></div>
+      <div class="stage dark"><svg width="52" height="52"><use href="#l4"/></svg><span class="word">nametrica</span></div>
+      <div class="mini"><svg width="32" height="32"><use href="#l4"/></svg><svg width="20" height="20"><use href="#l4"/></svg><svg width="16" height="16"><use href="#l4"/></svg></div>
+      <div class="info"><h2>4. O intervalo medido</h2><p>Duas mensagens e a cota entre elas, como em desenho técnico: o produto mede o espaço entre a pergunta e a resposta.</p></div>
+    </article>
+    <article>
+      <div class="stage"><svg width="52" height="52"><use href="#l5"/></svg><span class="word">nametrica</span></div>
+      <div class="stage dark"><svg width="52" height="52"><use href="#l5"/></svg><span class="word">nametrica</span></div>
+      <div class="mini"><svg width="32" height="32"><use href="#l5"/></svg><svg width="20" height="20"><use href="#l5"/></svg><svg width="16" height="16"><use href="#l5"/></svg></div>
+      <div class="info"><h2>5. Monograma n</h2><p>Um "n" minúsculo cuja perna termina em cauda de balão. É a opção mais de marca e a menos literal.</p></div>
+    </article>
+  </div>
+</main>
+</body>
+</html>

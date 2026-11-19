@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nametrica: tempo de atendimento no WhatsApp, medido</title>
+<meta name="description" content="A Nametrica lê o WhatsApp de atendimento da sua empresa e mostra quanto cada cliente esperou no seu horário, quais perguntas ficaram sem resposta e quais vendas escaparam. Só lê, nunca envia mensagem.">
+<link rel="canonical" href="https://nametrica.com.br/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/styles.css">
+<meta name="theme-color" content="#1d3b4a">
+<meta property="og:title" content="Nametrica">
+<meta property="og:description" content="Tempo de atendimento no WhatsApp, medido no horário da sua empresa.">
+<meta property="og:url" content="https://nametrica.com.br/">
+<meta property="og:locale" content="pt_BR">
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="door">
+  <div class="wrap bar">
+    <a class="brand vinyl" href="/" aria-label="Nametrica, início">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="3" y="7" width="16" height="12" rx="6" fill="#f7f8f6"/><rect x="29" y="29" width="16" height="12" rx="6" fill="#f7f8f6"/><path d="M11 25v12h12M37 23V11H25" fill="none" stroke="#f2b705" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span>nametrica</span>
+    </a>
+    <nav aria-label="Principal">
+      <ul>
+        <li class="hide-sm"><a href="#o-que-mede">O que mede</a></li>
+        <li class="hide-sm"><a href="#como-funciona">Como funciona</a></li>
+        <li><a href="/privacidade">Privacidade</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <div class="wrap door-body">
+    <div class="door-grid">
+      <div>
+        <h1 class="vinyl">A espera do seu cliente, medida no horário da sua empresa.</h1>
+        <p class="lede">A Nametrica lê o WhatsApp de atendimento da sua empresa e mostra quanto tempo cada cliente esperou, quais perguntas ficaram sem resposta e quais vendas escaparam. Ela só lê: nunca envia mensagem.</p>
+        <a class="btn btn-vinyl" href="mailto:privacidade@nametrica.com.br?subject=Quero%20conhecer%20a%20Nametrica">
+          <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg>
+          Falar com a Nametrica
+        </a>
+
+        <div class="plaque" aria-labelledby="placa">
+          <h2 id="placa" class="vinyl">Horário de atendimento</h2>
+          <dl>
+            <dt>Seg a sex</dt><dd>6h às 22h</dd>
+            <dt>Sábado</dt><dd>8h às 14h</dd>
+            <dt>Domingo</dt><dd>Fechado</dd>
+          </dl>
+          <p>Horário de exemplo. Cada empresa cadastra o seu, com feriados.</p>
+        </div>
+      </div>
+
+      <figure class="note" aria-labelledby="exemplo">
+        <p class="note-tag" id="exemplo">Exemplo de conversa de uma academia</p>
+        <div class="thread">
+          <div class="cota" aria-hidden="true">
+            <svg viewBox="0 0 28 100" preserveAspectRatio="none"><path pathLength="1" vector-effect="non-scaling-stroke" d="M26 2H6v96h20"/></svg>
+          </div>
+          <div class="msg msg-in">
+            <small>Cliente, terça 21h52</small>
+            <p>Oi! Vocês têm aula experimental amanhã cedo?</p>
+          </div>
+          <p class="night">A academia fecha às 22h e abre às 6h.</p>
+          <div class="msg msg-out">
+            <small>Recepção, quarta 6h08</small>
+            <p>Bom dia! Temos às 7h. Quer que eu reserve?</p>
+          </div>
+        </div>
+        <dl class="tally">
+          <dt>Espera no relógio</dt><dd class="clock">8h16</dd>
+          <dt>Espera no horário de atendimento</dt><dd><span class="useful">16 min</span></dd>
+        </dl>
+        <p class="tally-why">A Nametrica conta os 8 minutos antes de fechar e os 8 depois de abrir. A madrugada não pesa contra a sua equipe.</p>
+      </figure>
+    </div>
+  </div>
+</header>
+
+<main id="conteudo">
+  <section class="section" id="o-que-mede" aria-labelledby="t-mede">
+    <div class="wrap">
+      <h2 id="t-mede">O que a Nametrica mede</h2>
+      <p class="intro">Números calculados das mensagens, sempre no horário e no calendário da sua empresa. Quando não há dado suficiente, o painel mostra <span class="dash">—</span> em vez de zero.</p>
+      <dl class="rows">
+        <div><dt>Primeira resposta</dt><dd>Quanto tempo o cliente esperou até alguém da equipe responder, conversa por conversa e na média do dia.</dd></div>
+        <div><dt>Perguntas sem resposta</dt><dd>Perguntas de preço, horário ou plano que ficaram no ar, com o trecho da conversa que mostra isso.</dd></div>
+        <div><dt>Conversas abandonadas</dt><dd>Clientes que ficaram sem resposta além do limite de horas que a sua empresa define.</dd></div>
+        <div><dt>Oportunidades</dt><dd>Quem mostrou interesse, como pedir aula experimental ou perguntar valores, e pode ter ficado sem continuidade.</dd></div>
+        <div><dt>Qualidade das mensagens</dt><dd>Respostas da equipe com erro de escrita, pouco claras, com tom inadequado ou sem próximo passo, e uma sugestão de como melhorar.</dd></div>
+        <div><dt>Unidades e rede</dt><dd>Cada unidade com o seu horário, e a rede inteira lado a lado para quem tem mais de uma.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="section" id="como-funciona" aria-labelledby="t-como" data-tight>
+    <div class="wrap">
+      <h2 id="t-como">Como funciona</h2>
+      <p class="intro">Três passos, sem trocar o número nem o jeito como a sua equipe atende.</p>
+      <ol class="steps">
+        <li><h3>Conectar o número</h3><p>Você autoriza a Nametrica a acessar o número de atendimento pela plataforma oficial do WhatsApp Business, da Meta. A autorização pode ser retirada a qualquer momento.</p></li>
+        <li><h3>Ler as conversas</h3><p>As mensagens que chegam e saem são registradas com data e hora. Uma inteligência artificial classifica o assunto e se a pergunta foi respondida, sem receber nome nem telefone do cliente.</p></li>
+        <li><h3>Ver os números</h3><p>Você e os gestores das unidades acompanham os indicadores no painel, pelo celular ou pelo computador.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section band" aria-labelledby="t-le">
+    <div class="wrap">
+      <h2 id="t-le">Só lê. Nunca envia.</h2>
+      <p class="intro">A conversa é entre a sua empresa e o seu cliente. A Nametrica observa e mede, sem entrar nela.</p>
+      <div class="facts">
+        <div><h3>Nenhuma mensagem sai pela Nametrica</h3><p>A plataforma não responde, não dispara campanha e não fala com os seus clientes.</p></div>
+        <div><h3>Telefone cifrado</h3><p>O número do cliente fica cifrado no banco de dados e nunca aparece em registros do sistema.</p></div>
+        <div><h3>IA sem dados de identificação</h3><p>Para a análise vai só o texto necessário, sem nome nem telefone.</p></div>
+        <div><h3>Cada empresa só vê o que é dela</h3><p>Os dados de uma empresa nunca aparecem para outra nem são usados nas análises de outra.</p></div>
+      </div>
+      <p class="more"><a href="/privacidade">Ler a política de privacidade</a></p>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="t-quem">
+    <div class="wrap close">
+      <div>
+        <h2 id="t-quem">Feita primeiro para academias</h2>
+        <p>Começamos com academias e redes de academia, onde a dúvida sobre aula experimental chega às dez da noite e a venda se decide na resposta. Serve para qualquer empresa que atende pelo WhatsApp e quer saber, em números, como esse atendimento está.</p>
+      </div>
+      <a class="btn btn-glass" href="mailto:privacidade@nametrica.com.br?subject=Quero%20conhecer%20a%20Nametrica">
+        <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg>
+        Falar com a Nametrica
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-grid">
+    <div>
+      <a class="brand vinyl" href="/" aria-label="Nametrica, início">
+        <svg viewBox="0 0 48 48" aria-hidden="true" width="28" height="28"><rect x="3" y="7" width="16" height="12" rx="6" fill="#f7f8f6"/><rect x="29" y="29" width="16" height="12" rx="6" fill="#f7f8f6"/><path d="M11 25v12h12M37 23V11H25" fill="none" stroke="#f2b705" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span>nametrica</span>
+      </a>
+      <p>Nametrica é um serviço de Jessica Vieira da Silva Omena (MEI), CNPJ 63.474.834/0001-59, Santo André/SP, CEP 09251-000.</p>
+    </div>
+    <ul>
+      <li><a href="/privacidade">Política de privacidade</a></li>
+      <li><a href="/privacidade#exclusao-de-dados">Como pedir a exclusão de dados</a></li>
+      <li><a href="mailto:privacidade@nametrica.com.br">privacidade@nametrica.com.br</a></li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>
