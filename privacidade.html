@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Política de privacidade | Nametrica</title>
-<meta name="description" content="Como a Nametrica trata dados pessoais recebidos pela plataforma do WhatsApp Business da Meta e dos usuários do painel, conforme a LGPD, e como pedir a exclusão de dados.">
+<meta name="description" content="Como a Nametrica e a Conexxia tratam dados pessoais recebidos pelo WhatsApp e pelo Instagram, da Meta, e dos usuários do painel, conforme a LGPD, e como pedir a exclusão de dados.">
 <link rel="canonical" href="https://nametrica.com.br/privacidade">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
@@ -23,13 +23,13 @@
     <nav aria-label="Principal">
       <ul>
         <li><a href="/">Início</a></li>
-        <li><a href="#exclusao-de-dados">Excluir dados</a></li>
+        <li><a href="/exclusao-de-dados">Excluir dados</a></li>
       </ul>
     </nav>
   </div>
   <div class="wrap doc-head">
     <h1 class="vinyl">Política de privacidade</h1>
-    <p>Como a Nametrica trata os dados pessoais que recebe pela plataforma do WhatsApp Business, da Meta, e dos usuários do painel, conforme a Lei Geral de Proteção de Dados (Lei nº 13.709/2018, LGPD).</p>
+    <p>Como a Nametrica, no monitor de atendimento e na Conexxia, trata os dados pessoais que recebe pelo WhatsApp e pelo Instagram, da Meta, e dos usuários dos painéis, conforme a Lei Geral de Proteção de Dados (Lei nº 13.709/2018, LGPD).</p>
   </div>
 </header>
 
@@ -80,16 +80,20 @@
   </details>
 
   <article class="prose">
-    <p class="meta">Última atualização: 19 de novembro de 2026.</p>
+    <p class="meta">Última atualização: 2 de dezembro de 2026.</p>
 
     <h2 id="quem-somos">1. Quem somos</h2>
-    <p>A Nametrica é um serviço de software que mede a qualidade do atendimento feito pelo WhatsApp por empresas, como academias. Ela lê as conversas entre a empresa e os clientes dela e calcula indicadores como tempo de resposta, perguntas sem resposta e oportunidades de venda. <strong>A Nametrica nunca envia mensagens pelo WhatsApp</strong>: ela só lê.</p>
+    <p>A Nametrica oferece dois serviços de software:</p>
+    <ul>
+      <li><strong>Monitor de atendimento:</strong> mede a qualidade do atendimento feito pelo WhatsApp e pelo Instagram por empresas, como academias. Lê as conversas entre a empresa e os clientes dela e calcula indicadores como tempo de resposta, perguntas sem resposta e oportunidades de venda. <strong>O monitor nunca envia mensagens</strong>: ele só lê.</li>
+      <li><strong>Conexxia</strong> (<a href="https://conexxia.nametrica.com.br">conexxia.nametrica.com.br</a>): CRM para quem vende pelo WhatsApp. Organiza clientes, cardápio, estoque e pedidos a partir das conversas, e um agente de inteligência artificial responde aos clientes em nome do negócio, pelo WhatsApp e pelo Instagram, pela API oficial da Meta. O que é próprio da Conexxia está na <a href="#conexxia">seção 3.5</a>.</li>
+    </ul>
     <p>O serviço é prestado por <strong>Jessica Vieira da Silva Omena</strong>, empresária individual (MEI), CNPJ 63.474.834/0001-59, com sede em Santo André/SP, CEP 09251-000, Brasil ("Nametrica", "nós").</p>
 
     <h2 id="papeis">2. Controladora e operadora</h2>
     <p>A LGPD distingue quem decide sobre o tratamento (controladora) de quem trata os dados em nome dela (operadora).</p>
     <ul>
-      <li><strong>Conversas com clientes das empresas:</strong> a empresa que contrata a Nametrica é a controladora. A Nametrica é a operadora e trata esses dados apenas para prestar o serviço contratado, conforme as instruções da empresa e o contrato firmado com ela. Se você conversou com uma empresa pelo WhatsApp, o primeiro contato para exercer seus direitos é essa empresa; nós a ajudamos a atender o pedido.</li>
+      <li><strong>Conversas com clientes das empresas:</strong> a empresa que contrata a Nametrica é a controladora. A Nametrica é a operadora e trata esses dados apenas para prestar o serviço contratado, conforme as instruções da empresa e o contrato firmado com ela. Se você conversou com uma empresa pelo WhatsApp ou pelo Instagram, o primeiro contato para exercer seus direitos é essa empresa; nós a ajudamos a atender o pedido.</li>
       <li><strong>Dados das empresas contratantes e dos usuários do painel:</strong> a Nametrica é a controladora.</li>
     </ul>
 
@@ -104,24 +108,45 @@
     </ul>
     <p>Não guardamos imagens, vídeos nem documentos enviados nas conversas; registramos apenas que foram enviados.</p>
 
-    <h3>3.2 Fornecidos pelas empresas e pelos usuários do painel</h3>
+    <h3>3.2 Recebidos da Meta, pelo Instagram</h3>
+    <p>Quando uma unidade conecta a conta profissional do Instagram dela pelo login do Instagram ("Instagram API with Instagram Login"), com as permissões <code>instagram_business_basic</code> e <code>instagram_business_manage_messages</code>, recebemos:</p>
+    <ul>
+      <li><strong>Dados da conta da empresa:</strong> identificador e nome de usuário (@) da conta profissional e o token de acesso concedido, guardado cifrado.</li>
+      <li><strong>Mensagens diretas:</strong> texto das mensagens trocadas entre a conta e os clientes, data e hora, direção (recebida ou enviada) e tipo (texto, áudio, imagem, vídeo, compartilhamento, resposta a story).</li>
+      <li><strong>Dados dos contatos:</strong> identificador do remetente no Instagram (IGSID) e o nome de usuário (@) dele.</li>
+    </ul>
+    <p>Não guardamos áudios, imagens nem vídeos do Instagram; registramos apenas que foram enviados. Não lemos comentários nem publicações.</p>
+
+    <h3>3.3 Fornecidos pelas empresas e pelos usuários do painel</h3>
     <ul>
       <li>Nome, e-mail, cargo, unidade e permissões de cada usuário; senha armazenada apenas como resumo criptográfico (hash).</li>
       <li>Dados cadastrais da empresa: nome, unidades, horário de atendimento, feriados e metas.</li>
       <li>Quando a empresa importa, dados de clientes e planos (por exemplo, nome do cliente, plano contratado e vendedor responsável).</li>
     </ul>
 
-    <h3>3.3 Gerados pelo uso do serviço</h3>
+    <h3>3.4 Gerados pelo uso do serviço</h3>
     <ul>
       <li>Indicadores calculados, classificações das conversas e as evidências (trechos) que as justificam.</li>
       <li>Registros de acesso e de auditoria: quem acessou, quando, e ações sensíveis como abrir uma conversa completa, corrigir uma análise ou excluir conversas. Esses registros guardam identificadores, nunca o texto das mensagens.</li>
     </ul>
+
+    <h3 id="conexxia">3.5 Na Conexxia</h3>
+    <p>Na Conexxia, o negócio conecta o número do WhatsApp Business pelo cadastro oficial da Meta (Embedded Signup) e, se quiser, a conta profissional do Instagram pelo login do Instagram. Além do que está nas seções 3.1 a 3.4, tratamos:</p>
+    <ul>
+      <li><strong>Mensagens enviadas:</strong> as respostas do agente, as mensagens que a pessoa que vende manda pelo painel ou pelo celular (Coexistência) e os modelos de mensagem aprovados pela Meta, com o status de entrega.</li>
+      <li><strong>Cadastro do cliente final:</strong> nome, nome de perfil, telefone (cifrado) ou identificador do Instagram, histórico de pedidos, totais de compra e notas sobre preferências, sem dados sensíveis.</li>
+      <li><strong>Pedidos e cardápio:</strong> itens, valores, forma de retirada ou entrega, endereço quando informado, pagamento declarado, produtos e estoque.</li>
+      <li><strong>Áudios:</strong> transcritos para o agente entender o pedido e descartados em seguida; guardamos só o texto.</li>
+      <li><strong>Notificações:</strong> a assinatura de notificação do aparelho de quem usa o app, para avisos como venda nova e estoque acabando.</li>
+    </ul>
+    <p>O agente responde só a quem escreveu para o negócio e dentro do escopo dele. Fora da janela de 24 horas, só saem modelos aprovados pela Meta; não há campanhas nem envio em massa, e quem pede para não receber mensagens deixa de recebê-las.</p>
 
     <h2 id="finalidades">4. Para que usamos</h2>
     <ul>
       <li>Calcular os indicadores de atendimento no horário e no calendário de cada empresa.</li>
       <li>Classificar o assunto das conversas, se as perguntas foram respondidas e a qualidade das mensagens da equipe.</li>
       <li>Mostrar esses resultados aos usuários autorizados de cada empresa, no painel.</li>
+      <li>Na Conexxia: responder aos clientes do negócio, registrar pedidos, atualizar o estoque e avisar a pessoa que vende.</li>
       <li>Autenticar usuários, controlar permissões, prevenir fraudes e manter a segurança.</li>
       <li>Prestar suporte e enviar comunicações sobre o serviço (por exemplo, convites, redefinição de senha e avisos).</li>
       <li>Cumprir obrigações legais e regulatórias.</li>
@@ -143,22 +168,23 @@
     <p>Mensagens podem conter dados sensíveis, como informações de saúde citadas pelo cliente. Esses dados não viram campo próprio nem são usados para outra finalidade, e só usuários autorizados da empresa podem abrir a conversa completa.</p>
 
     <h2 id="meta">6. Dados da plataforma Meta</h2>
-    <p>Os dados recebidos pela plataforma do WhatsApp Business são usados exclusivamente para prestar o serviço à empresa que os autorizou, conforme os Termos da Plataforma Meta e as políticas do WhatsApp Business. Em especial:</p>
+    <p>Os dados recebidos pelo WhatsApp e pelo Instagram são usados exclusivamente para prestar o serviço à empresa que os autorizou, conforme os Termos da Plataforma Meta e as políticas do WhatsApp e do Instagram. Em especial:</p>
     <ul>
       <li>Não vendemos, licenciamos nem compartilhamos esses dados com terceiros, exceto os prestadores listados na seção 8, que tratam os dados em nosso nome.</li>
       <li>Não usamos esses dados para publicidade, para criar perfis de pessoas fora do contexto do serviço nem para verificar elegibilidade a crédito, emprego, moradia ou seguro.</li>
-      <li>Não enviamos mensagens em nome da empresa.</li>
-      <li>A empresa pode retirar o acesso da Nametrica a qualquer momento, nas configurações da sua conta empresarial da Meta ou pedindo para nós. Depois disso, não recebemos novas mensagens, e os dados já recebidos seguem a seção 10.</li>
+      <li>O monitor não envia, responde nem reage a mensagens. A Conexxia envia mensagens só em nome do negócio que a contratou, para quem escreveu para ele, dentro das políticas do WhatsApp e do Instagram.</li>
+      <li>A empresa pode retirar o acesso da Nametrica a qualquer momento, no painel (Configurações), nas configurações da conta na Meta ou no Instagram, ou pedindo para nós. Ao desconectar o Instagram, o token de acesso é descartado. Depois disso, não recebemos novas mensagens, e os dados já recebidos seguem a seção 10.</li>
     </ul>
 
     <h2 id="ia">7. Inteligência artificial</h2>
-    <p>Usamos modelos de inteligência artificial da OpenAI para classificar as conversas e, quando a empresa liga, para transcrever áudios. Para isso:</p>
+    <p>Usamos modelos de inteligência artificial da OpenAI para classificar as conversas e transcrever áudios e, na Conexxia, para o agente responder aos clientes e montar pedidos. Para isso:</p>
     <ul>
       <li>Vai para a IA apenas o texto necessário à análise. Nome, telefone, e-mail e CPF do cliente são retirados ou trocados por marcadores antes do envio.</li>
       <li>O áudio enviado para transcrição não é guardado pela Nametrica; guardamos só o texto resultante.</li>
       <li>Pelos termos da API da OpenAI, os dados enviados não são usados para treinar os modelos dela.</li>
       <li>A IA nunca calcula tempos: os indicadores de tempo são calculados por regras fixas, a partir dos horários das mensagens.</li>
       <li>Cada análise registra o modelo usado e as evidências, e pode ser revisada e corrigida por uma pessoa.</li>
+      <li>Na Conexxia, o agente usa só os dados do próprio negócio (cardápio, estoque, pedidos e a conversa), nunca inventa preço nem produto, e cada resposta fica registrada. A pessoa que vende pode assumir a conversa ou pausar o agente a qualquer momento.</li>
     </ul>
 
     <h2 id="compartilhamento">8. Com quem compartilhamos</h2>
@@ -167,7 +193,7 @@
     <table>
       <thead><tr><th scope="col">Prestador</th><th scope="col">Para quê</th></tr></thead>
       <tbody>
-        <tr><td>Meta Platforms (WhatsApp Business)</td><td>Entrega das mensagens da conta da empresa para a Nametrica.</td></tr>
+        <tr><td>Meta Platforms (WhatsApp e Instagram)</td><td>Entrega das mensagens da conta da empresa para a Nametrica.</td></tr>
         <tr><td>DigitalOcean</td><td>Hospedagem dos servidores e do banco de dados.</td></tr>
         <tr><td>OpenAI</td><td>Classificação das conversas e transcrição de áudio, sem dados de identificação.</td></tr>
         <tr><td>Resend</td><td>Envio de e-mails do serviço (convites, senhas e avisos).</td></tr>
@@ -191,9 +217,9 @@
 
     <h2 id="seguranca">11. Segurança</h2>
     <ul>
-      <li>Tráfego cifrado (HTTPS) e telefone dos clientes cifrado no banco de dados.</li>
+      <li>Tráfego cifrado (HTTPS); telefone dos clientes e tokens de acesso cifrados no banco de dados.</li>
       <li>Isolamento dos dados por empresa e acesso controlado por permissão: cada pessoa vê só as unidades que pode acompanhar.</li>
-      <li>Registros do sistema sem texto de mensagem, telefone, nome de contato ou credenciais.</li>
+      <li>Registros do sistema sem texto de mensagem, telefone, nome de contato, tokens ou credenciais.</li>
       <li>Registro de auditoria para abertura de conversa completa, correções e exclusões.</li>
     </ul>
     <p>Em caso de incidente de segurança que possa causar risco ou dano relevante, avisaremos as empresas afetadas e a Autoridade Nacional de Proteção de Dados (ANPD), conforme a LGPD.</p>
@@ -203,9 +229,10 @@
     <p>Se você é cliente de uma empresa que usa a Nametrica, faça o pedido à empresa, que é a controladora dos seus dados. Se preferir, escreva para nós e encaminharemos o pedido a ela. Também é seu direito reclamar à ANPD.</p>
 
     <h2 id="exclusao-de-dados">13. Exclusão de dados</h2>
+    <p>O passo a passo completo, inclusive como desconectar o Instagram, está em <a href="/exclusao-de-dados">Exclusão de dados</a>.</p>
     <div class="callout"><p>Para pedir a exclusão dos seus dados, escreva para <a href="mailto:privacidade@nametrica.com.br?subject=Exclus%C3%A3o%20de%20dados">privacidade@nametrica.com.br</a> com o assunto "Exclusão de dados".</p></div>
     <ol>
-      <li>Informe o seu nome, o número de WhatsApp usado na conversa e o nome da empresa com quem você conversou. Se você é usuário do painel, informe o e-mail da sua conta.</li>
+      <li>Informe o seu nome, o número de WhatsApp ou o @ do Instagram usado na conversa e o nome da empresa com quem você conversou. Se você é usuário do painel, informe o e-mail da sua conta.</li>
       <li>Podemos pedir uma confirmação simples de que o pedido é seu, para proteger seus dados de pedidos falsos.</li>
       <li>Confirmamos o recebimento em até 5 dias úteis e concluímos a exclusão em até 15 dias, avisando a empresa controladora quando for o caso.</li>
       <li>São excluídos as conversas, as mensagens, as transcrições, as análises e os eventos ligados ao seu contato. Fica apenas o registro de que a exclusão foi feita, sem o conteúdo, e o que a lei obrigar a guardar.</li>
@@ -239,7 +266,8 @@
     </div>
     <ul>
       <li><a href="/">Início</a></li>
-      <li><a href="#exclusao-de-dados">Como pedir a exclusão de dados</a></li>
+      <li><a href="/termos">Termos de serviço</a></li>
+      <li><a href="/exclusao-de-dados">Como pedir a exclusão de dados</a></li>
       <li><a href="mailto:privacidade@nametrica.com.br">privacidade@nametrica.com.br</a></li>
     </ul>
   </div>
